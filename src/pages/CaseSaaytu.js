@@ -34,7 +34,7 @@ export default function CaseSaaytu() {
           </a>
           <span className="mono muted">
             <span dangerouslySetInnerHTML={{__html:t('case.label')}} />
-            {" 03 / 04"}
+            {" 03 / 05"}
           </span>
         </div>
         <section className="case-hero">

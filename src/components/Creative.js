@@ -255,7 +255,7 @@ export default function Creative({ page }) {
   // Rideau de transition vers les études de cas et la page contact.
   useEffect(() => {
     if (prefersReducedMotion()) return undefined;
-    const NAMES = { leeral: 'Leeral', sunuchat: 'SunuChat', saaytu: 'Saaytu Mbay', waluma: 'Waluma', contact: 'Contact',
+    const NAMES = { leeral: 'Leeral', sunuchat: 'SunuChat', saaytu: 'Saaytu Mbay', waluma: 'Waluma', arah: 'Arah!', contact: 'Contact',
       'svc-site': { fr: 'Site web', en: 'Websites' }, 'svc-platform': { fr: 'Plateforme', en: 'Platforms' }, 'svc-ai': { fr: 'Chatbots & IA', en: 'Chatbots & AI' } };
     const cur = document.createElement('div');
     cur.className = 'curtain';

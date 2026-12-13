@@ -37,6 +37,7 @@ export default function Footer() {
             <a href={L('sunuchat')}>SunuChat</a>
             <a href={L('saaytu')}>Saaytu Mbay</a>
             <a href={L('waluma')}>Waluma</a>
+            <a href={L('arah')}>Arah!</a>
           </div>
           <div>
             <span className="mono muted">{f.social}</span>

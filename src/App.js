@@ -13,6 +13,7 @@ import CaseLeeral from './pages/CaseLeeral';
 import CaseSunuChat from './pages/CaseSunuChat';
 import CaseSaaytu from './pages/CaseSaaytu';
 import CaseWaluma from './pages/CaseWaluma';
+import CaseArah from './pages/CaseArah';
 import Contact from './pages/Contact';
 import ServicePage from './pages/ServicePage';
 import { Analytics } from '@vercel/analytics/react';
@@ -24,6 +25,7 @@ const PAGES = {
   sunuchat: CaseSunuChat,
   saaytu: CaseSaaytu,
   waluma: CaseWaluma,
+  arah: CaseArah,
   contact: Contact,
   'svc-site': ServicePage,
   'svc-platform': ServicePage,

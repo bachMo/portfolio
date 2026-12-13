@@ -5,7 +5,7 @@ import { prefersReducedMotion } from '../hooks/motion';
 import Reel from './Reel';
 
 /*
- * Showreel 3D de l'accueil : les quatre études de cas en vidéo, disposées
+ * Showreel 3D de l'accueil : les cinq études de cas en vidéo, disposées
  * en arc dans l'espace. Sur grand écran, la section reste fixée et le
  * défilement fait tourner l'arc ; la carte au premier plan joue sa vidéo.
  * Sur mobile (ou animations réduites) : une rangée qui se fait glisser.
@@ -15,10 +15,11 @@ const ITEMS = [
   { id: 'sunuchat', name: 'Sunu<em>Chat</em>', k: { fr: 'Chatbot IA · santé publique', en: 'AI chatbot · public health' } },
   { id: 'saaytu', name: 'Saaytu <em>Mbay</em>', k: { fr: 'Chatbot IA · agriculture', en: 'AI chatbot · farming' } },
   { id: 'waluma', name: 'Walu<em>ma</em>', k: { fr: 'Santé · web + mobile', en: 'Health · web + mobile' } },
+  { id: 'arah', name: 'Ara<em>h!</em>', k: { fr: 'Agent IA · veille d’opportunités', en: 'AI agent · opportunity monitoring' } },
 ];
 const TXT = {
-  fr: { kicker: 'SHOWREEL — QUATRE PRODUITS EN MOUVEMENT', title: 'Voir le travail <em>bouger.</em>', sub: 'Quatre études de cas, chacune résumée en huit secondes : le problème, le produit, ce qu’il change.', open: 'Ouvrir l’étude de cas', hint: 'Faites défiler', swipe: 'Glissez' },
-  en: { kicker: 'SHOWREEL — FOUR PRODUCTS IN MOTION', title: 'See the work <em>move.</em>', sub: 'Four case studies, each summed up in eight seconds: the problem, the product, what it changes.', open: 'Open the case study', hint: 'Keep scrolling', swipe: 'Swipe' },
+  fr: { kicker: 'SHOWREEL — CINQ PRODUITS EN MOUVEMENT', title: 'Voir le travail <em>bouger.</em>', sub: 'Cinq études de cas, chacune résumée en huit secondes : le problème, le produit, ce qu’il change.', open: 'Ouvrir l’étude de cas', hint: 'Faites défiler', swipe: 'Glissez' },
+  en: { kicker: 'SHOWREEL — FIVE PRODUCTS IN MOTION', title: 'See the work <em>move.</em>', sub: 'Five case studies, each summed up in eight seconds: the problem, the product, what it changes.', open: 'Open the case study', hint: 'Keep scrolling', swipe: 'Swipe' },
 };
 const h = (s) => ({ __html: s });
 

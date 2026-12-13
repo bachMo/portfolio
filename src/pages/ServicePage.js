@@ -22,7 +22,7 @@ const CHECK = (
   <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" /></svg>
 );
 // Aperçus affichés au survol de la liste « Déjà réalisé »
-const PREVIEW = { '/waluma': img.waluma, '/sunuchat': img.sunuchat, '/leeral': img.leeralExplication, 'https://spot-sc46.vercel.app/': img.spot, 'https://melimicro.com': img.melimicro };
+const PREVIEW = { '/arah': img.arah, '/waluma': img.waluma, '/sunuchat': img.sunuchat, '/leeral': img.leeralExplication, 'https://spot-sc46.vercel.app/': img.spot, 'https://melimicro.com': img.melimicro };
 // Petits pictos des étapes de travail
 const STEP_ICONS = [
   <path key="0" d="M4 6h16v10H8l-4 4z" />,

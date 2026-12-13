@@ -21,7 +21,7 @@ export default function CaseWaluma() {
           </a>
           <span className="mono muted">
             <span dangerouslySetInnerHTML={{__html:t('case.label')}} />
-            {" 04 / 04"}
+            {" 04 / 05"}
           </span>
         </div>
         <section className="case-hero">
@@ -108,7 +108,7 @@ export default function CaseWaluma() {
             </div>
           </div>
         </section>
-        <NextCase href={L('leeral')} name="Leeral" label={t('case.next')} kicker={t('le.k')} img={img.leeralExplication} />
+        <NextCase href={L('arah')} name="Arah!" label={t('case.next')} kicker={t('ar.k')} img={img.arah} />
       </div>
     </main>
   );

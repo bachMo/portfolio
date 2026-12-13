@@ -4,12 +4,12 @@ import { prefersReducedMotion } from '../hooks/motion';
 import signature from '../data/signature';
 import { localize } from '../routes';
 
-const TABS = [['docs', 'sig.tab0'], ['sante', 'sig.tab1'], ['agri', 'sig.tab2']];
+const TABS = [['arah', 'sig.tab3'], ['docs', 'sig.tab0'], ['sante', 'sig.tab1'], ['agri', 'sig.tab2']];
 
 /** Projets signature : onglets + pipeline où un signal traverse les 6 étapes. */
 export default function Signature() {
   const { lang, t } = usePrefs();
-  const [sig, setSig] = useState('docs');
+  const [sig, setSig] = useState('arah');
   const [fading, setFading] = useState(false);
   const [lit, setLit] = useState(() => new Set());
   const pipeRef = useRef(null);

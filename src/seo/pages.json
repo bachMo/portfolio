@@ -97,6 +97,18 @@
         "description": "Waluma case study: home healthcare in Dakar, connecting patients with verified practitioners, with a live map and arrival tracking. Web and mobile."
       }
     },
+    "arah": {
+      "fr": {
+        "path": "/arah",
+        "title": "Arah! : l’agent IA qui trouve appels d’offres et financements",
+        "description": "Étude de cas Arah! : un agent IA gratuit et open source qui repère chaque matin appels d’offres, financements et emplois en Afrique de l’Ouest, et aide à y répondre."
+      },
+      "en": {
+        "path": "/en/arah",
+        "title": "Arah!: the AI agent that finds tenders and funding | Bachir Sy",
+        "description": "Arah! case study: a free, open-source AI agent that finds tenders, funding and jobs in West Africa every morning, scores each call and helps you apply."
+      }
+    },
     "contact": {
       "fr": {
         "path": "/contact",

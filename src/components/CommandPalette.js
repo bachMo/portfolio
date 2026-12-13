@@ -51,6 +51,7 @@ export default function CommandPalette() {
     { g: tx.cases, label: 'SunuChat', k: 'IA', run: go(pathFor('sunuchat', lang)) },
     { g: tx.cases, label: 'Saaytu Mbay', k: 'IA', run: go(pathFor('saaytu', lang)) },
     { g: tx.cases, label: 'Waluma', k: 'Web', run: go(pathFor('waluma', lang)) },
+    { g: tx.cases, label: 'Arah!', k: 'IA', run: go(pathFor('arah', lang)) },
     { g: tx.act, label: tx.contact, k: '✉', run: go(pathFor('contact', lang)) },
     { g: tx.act, label: tx.mail, k: '⧉', run: () => {
       const done = () => { setToast(tx.copied); setTimeout(() => setToast(''), 2200); };

@@ -24,6 +24,7 @@ const CASES = {
   sunuchat: { k: 'sc', name: 'SunuChat' },
   saaytu: { k: 'sm', name: 'Saaytu Mbay' },
   waluma: { k: 'wl', name: 'Waluma' },
+  arah: { k: 'ar', name: 'Arah!' },
 };
 const VIDEO_DATE = '2026-10-30';
 const SERVICE_IDS = ['svc-site', 'svc-platform', 'svc-ai'];

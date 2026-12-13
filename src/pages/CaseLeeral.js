@@ -30,7 +30,7 @@ export default function CaseLeeral() {
           </a>
           <span className="mono muted">
             <span dangerouslySetInnerHTML={html(t('case.label'))} />
-            {' 01 / 04'}
+            {' 01 / 05'}
           </span>
         </div>
 

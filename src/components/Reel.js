@@ -9,7 +9,7 @@ import { prefersReducedMotion } from '../hooks/motion';
  * - rien ne démarre seul si l'utilisateur réduit les animations
  * `active` (facultatif) permet au parent de décider qui joue (carrousel 3D).
  */
-export const REELS = ['leeral', 'sunuchat', 'saaytu', 'waluma'];
+export const REELS = ['leeral', 'sunuchat', 'saaytu', 'waluma', 'arah'];
 const src = (id, ext) => `/reels/${id}.${ext}`;
 
 export default function Reel({ id, label, active = true, className = '' }) {

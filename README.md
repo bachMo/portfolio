@@ -79,7 +79,7 @@ src/
   data/                  Projets signature, projets en équipe, messages du formulaire
   components/            Nav, Waveform, Tx (titres « transcrits »), Signature, TeamRail,
                          ContactForm (EmailJS), ThemeToggle, LangSwitch, Footer…
-  pages/                 Home, CaseSunuChat, CaseSaaytu, CaseWaluma, Contact
+  pages/                 Home, CaseArah, CaseLeeral, CaseSunuChat, CaseSaaytu, CaseWaluma, Contact
   assets/                Captures des projets
   config.js              Lecture des variables .env
 ```

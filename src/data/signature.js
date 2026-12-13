@@ -1,6 +1,53 @@
-// Projets signature (onglets Leeral / SunuChat / Saaytu Mbay) — FR et EN
+// Projets signature (onglets Arah! / Leeral / SunuChat / Saaytu Mbay) — FR et EN
 const signature = {
   "fr": {
+    "arah": {
+      "name": "Arah! — veille d'opportunités",
+      "h1": "Des appels d'offres ratés faute de temps ?",
+      "h2": "Arah! les guette chaque matin et aide à y répondre.",
+      "href": "/arah",
+      "role": "Initiateur, designer produit et seul développeur : agents, API, site, constellation 3D, administration.",
+      "ctx": "Mon propre produit, gratuit et open source, construit à Dakar pour l'Afrique de l'Ouest et financé par les dons.",
+      "done": "En ligne sur araah.site, en français, en anglais et en espagnol. Le code est ouvert sur GitHub.",
+      "steps": [
+        {
+          "title": "Veille",
+          "desc": "Chaque matin, l'agent parcourt les sources publiques : appels d'offres, financements, concours, programmes, emplois.",
+          "tech": "Veilleur · tâche planifiée",
+          "hot": false
+        },
+        {
+          "title": "Tri",
+          "desc": "Doublons écartés, offres expirées retirées, texte de l'offre remis en forme.",
+          "tech": "Dédoublonnage · nettoyage",
+          "hot": false
+        },
+        {
+          "title": "Résumé",
+          "desc": "Chaque offre expliquée en clair : qui, quoi, combien, pièces à fournir, date limite.",
+          "tech": "LLM · « En bref »",
+          "hot": false
+        },
+        {
+          "title": "Score",
+          "desc": "Une note sur 100 pour chaque profil, avec ses raisons : secteur, zone, montant, délai.",
+          "tech": "Analyste · score expliqué",
+          "hot": true
+        },
+        {
+          "title": "Suivi",
+          "desc": "Rappels avant la date limite, résumé par e-mail, pièces du coffre qui vont expirer.",
+          "tech": "Suivi · e-mails",
+          "hot": false
+        },
+        {
+          "title": "Réponse",
+          "desc": "Matrice d'exigences et brouillon de lettre à relire, dans la langue de l'offre.",
+          "tech": "Rédacteur · brouillon",
+          "hot": false
+        }
+      ]
+    },
     "docs": {
       "name": "Leeral — documents du quotidien",
       "h1": "Un papier incompris ?",
@@ -144,6 +191,53 @@ const signature = {
     }
   },
   "en": {
+    "arah": {
+      "name": "Arah! — opportunity monitoring",
+      "h1": "Missing tenders for lack of time?",
+      "h2": "Arah! watches for them every morning and helps you apply.",
+      "href": "/arah",
+      "role": "Founder, product designer and sole developer: agents, API, website, 3D constellation, admin.",
+      "ctx": "My own product, free and open source, built in Dakar for West Africa and funded by donations.",
+      "done": "Live at araah.site in French, English and Spanish. The code is open on GitHub.",
+      "steps": [
+        {
+          "title": "Watch",
+          "desc": "Every morning the agent goes through public sources: tenders, funding, competitions, programmes, jobs.",
+          "tech": "Watcher · scheduled job",
+          "hot": false
+        },
+        {
+          "title": "Clean",
+          "desc": "Duplicates dropped, expired calls removed, the offer text laid out again.",
+          "tech": "Deduplication · cleanup",
+          "hot": false
+        },
+        {
+          "title": "Summary",
+          "desc": "Each call explained plainly: who, what, how much, documents required, deadline.",
+          "tech": "LLM · “In brief”",
+          "hot": false
+        },
+        {
+          "title": "Score",
+          "desc": "A score out of 100 for each profile, with its reasons: sector, area, amount, time left.",
+          "tech": "Analyst · explained score",
+          "hot": true
+        },
+        {
+          "title": "Follow-up",
+          "desc": "Reminders before the deadline, an email digest, vault documents about to expire.",
+          "tech": "Tracker · emails",
+          "hot": false
+        },
+        {
+          "title": "Response",
+          "desc": "Requirements matrix and a draft letter to review, in the language of the call.",
+          "tech": "Writer · draft",
+          "hot": false
+        }
+      ]
+    },
     "docs": {
       "name": "Leeral — everyday paperwork",
       "h1": "Paperwork you don’t understand?",
